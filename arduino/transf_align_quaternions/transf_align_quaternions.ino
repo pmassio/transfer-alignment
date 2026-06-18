@@ -4,10 +4,8 @@
 #include <Wire.h>         // ?
 
 using Eigen::MatrixXf;
-//MatrixXf Xi=MatrixXf::Zero(3,6);
 MatrixXf hi=MatrixXf::Zero(8,4);
 MatrixXf qi=MatrixXf::Zero(4,1);
-//MatrixXf yi=MatrixXf::Zero(8,1);
 MatrixXf Pi=MatrixXf::Identity(4,4);
 MatrixXf Gi=MatrixXf::Zero(4,8);
 MatrixXf I=MatrixXf::Identity(8,8);
