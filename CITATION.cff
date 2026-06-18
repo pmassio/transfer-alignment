@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this teaching material, please cite it as below."
+title: "Transfer Alignment Lab: Arduino-Based Teaching Material for Recursive Least Squares"
+authors:
+  - family-names: Massioni
+    given-names: Paolo
+    orcid: "https://orcid.org/YOUR-ORCID-HERE"
+version: "1.0.0"
+date-released: "2026-XX-XX"
+license: "MIT"
+repository-code: "https://github.com/YOUR-USERNAME/transfer-alignment-lab"
+keywords:
+  - recursive least squares
+  - system identification
+  - inertial measurement unit
+  - transfer alignment
+  - quaternion
+  - teaching
+  - Arduino
+abstract: "Arduino-based teaching material for recursive least squares, inertial sensing, and transfer alignment using two IMUs. The repository contains a student stub, a small-angle recursive least-squares implementation, a quaternion-based large-angle implementation, a Python visualisation tool, and a 3D-printable support for an approximately 15 degree slave-IMU offset."
