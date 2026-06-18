@@ -98,31 +98,10 @@ Change these values if your Arduino uses a different serial port.
 
 Close the Arduino Serial Monitor or Serial Plotter before launching the Python visualisation script, because only one program can normally open the serial port at a time.
 
-## Suggested teaching use
-
-During a lab session, distribute only:
-
-```text
-arduino/transf_align_stub/
-python/visual.py
-python/requirements.txt
-docs/lab_sheet.pdf
-```
-
-Keep the solution sketches private until after the session if students are expected to derive and implement the algorithms.
-
-The 15 degree STL support can be used either by the instructor for a controlled demonstration or by students for a repeatable validation case.
 
 ## Citation
 
-A `CITATION.cff` file is included. Before making a public release, update the ORCID, repository URL, date, and DOI fields.
-
-For a paper, the recommended workflow is:
-
-1. Put this repository on GitHub or GitLab.
-2. Create a versioned release, for example `v1.0.0`.
-3. Archive the release on Zenodo or Software Heritage.
-4. Cite the archived release DOI in the paper.
+A `CITATION.cff` file is included.
 
 ## License
 
