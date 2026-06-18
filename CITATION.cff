@@ -4,11 +4,11 @@ title: "Transfer Alignment Lab: Arduino-Based Teaching Material for Recursive Le
 authors:
   - family-names: Massioni
     given-names: Paolo
-    orcid: "https://orcid.org/YOUR-ORCID-HERE"
+    orcid: "https://orcid.org/0000-0001-8620-9507"
 version: "1.0.0"
-date-released: "2026-XX-XX"
+date-released: "2026-06-18"
 license: "MIT"
-repository-code: "https://github.com/YOUR-USERNAME/transfer-alignment-lab"
+repository-code: "https://github.com/pmassio/transfer-alignment"
 keywords:
   - recursive least squares
   - system identification
