@@ -4,7 +4,7 @@ Arduino-based teaching material for recursive least squares, inertial sensing, a
 
 This repository accompanies a practical activity in which students estimate the constant angular offset between two inertial measurement units (IMUs): a master IMU mounted on an Arduino 9-axis motion shield and a slave IMU mounted on a Modulino Movement module. The material is designed for teaching least squares, recursive least squares, forgetting factors, inertial measurements, quaternion representations, and frame transformations with a tangible real-time experiment.
 
-This experience can be run on an Arduino Plug nad Make Kit equipped with an extra Arduino 9 Axis Motion Shield.
+This experience can be run on an Arduino Plug and Make Kit equipped with an extra Arduino 9 Axis Motion Shield.
 
 ## Repository contents
 
