@@ -33,7 +33,7 @@ SLAVE_AXIS_LENGTH = 0.65
 
 # Set this to True if the signs/rotation sense need to be inverted
 # after comparison with the physical platform.
-USE_INVERSE_ROTATION = False
+USE_INVERSE_ROTATION = True
 
 
 # -------------------------------------------------------------------------
