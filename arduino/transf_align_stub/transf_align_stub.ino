@@ -58,18 +58,18 @@ void loop() //This code is looped forever
 
     // fill in your code here!
     // You can read the sensor data with the following instructions:
-    // mySensor.readAccelX();    
-    // mySensor.readAccelY();
-    // mySensor.readAccelZ();
-    // mySensor.readGyroX();
-    // mySensor.readGyroY();
-    // mySensor.readGyroZ();
-    // movement.getX(); 
-    // movement.getY(); 
-    // movement.getZ(); 
-    // movement.getRoll(); 
-    // movement.getPitch(); 
-    // movement.getYaw(); 
+    // mySensor.readAccelX();    // [m/s^2]
+    // mySensor.readAccelY();    // [m/s^2]
+    // mySensor.readAccelZ();    // [m/s^2] 
+    // mySensor.readGyroX();     // [deg/s]
+    // mySensor.readGyroY();     // [deg/s]
+    // mySensor.readGyroZ();     // [deg/s] 
+    // movement.getX();          // [g] 
+    // movement.getY();          // [g] 
+    // movement.getZ();          // [g]  
+    // movement.getRoll();       // [deg/s]
+    // movement.getPitch();      // [deg/s]
+    // movement.getYaw();        // [deg/s]
 
     Serial.print(wi(0,0)*57.295); //Heading data
     Serial.print(",");
