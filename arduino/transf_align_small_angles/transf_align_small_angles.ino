@@ -71,9 +71,9 @@ void loop() //This code is looped forever
     hi(5,0)=-hi(3,2);
     hi(4,2)=-hi(5,1);
 
-    yi(0,0)=hi(2,1)-movement.getX(); //
-    yi(1,0)=hi(0,2)-movement.getY(); //
-    yi(2,0)=hi(1,0)-movement.getZ(); //
+    yi(0,0)=hi(2,1)-movement.getX()*9.81; //
+    yi(1,0)=hi(0,2)-movement.getY()*9.81; //
+    yi(2,0)=hi(1,0)-movement.getZ()*9.81; //
     yi(3,0)=hi(5,1)-movement.getRoll(); //
     yi(4,0)=hi(3,2)-movement.getPitch(); //
     yi(5,0)=hi(4,0)-movement.getYaw(); //
